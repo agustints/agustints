@@ -21,60 +21,67 @@ I'm excited to see where my journey as a developer takes me. 🚀
 - [Vercel AI SDK | Docs: Update function name from AWSBedrockCohereStream to AWSBedrockLlama2Stream](https://github.com/vercel/ai/pull/924)
 
 ### Technologies 📦
-
-<code><img height="27" src="./icons/html5.svg" alt="html5" title="HTML5"></code>
-<code><img height="27" src="./icons/css3.svg" alt="css3" title="CSS3"></code>
-<code><img height="27" src="./icons/javascript.svg" alt="javascript" title="JavaScript"></code>
-<code><img height="27" src="./icons/typescript.svg" alt="typescript" title="TypeScript"></code>
-<code><img height="27" src="./icons/nodejs.svg" alt="node.js" title="Node.js"></code>
-<code><img height="27" src="./icons/python.svg" alt="python" title="Python"></code>
-<code><img height="27" src="./icons/hasura.svg" alt="hasura" title="Hasura"></code>
-<code><img height="27" src="./icons/mongodb.svg" alt="mongodb" title="MongoDB"></code>
-<code><img height="27" src="./icons/mysql.svg" alt="mysql" title="MySQL"></code>
-<code><img height="27" src="./icons/postgresql.svg" alt="postgresql" title="PostgreSQL"></code>
+<p>
+<a href="https://www.w3.org/html/logo/" title="HTML5 logo by W3C"><img src="./icons/html5.svg" width="28" height="28" alt="HTML5 logo by W3C" title="HTML5 logo by W3C"></a>&nbsp;
+<img src="./icons/css3.svg" width="28" height="28" alt="CSS3" title="CSS3">&nbsp;
+<img src="./icons/javascript.svg" width="28" height="28" alt="JavaScript" title="JavaScript">&nbsp;
+<img src="./icons/typescript.svg" width="28" height="28" alt="TypeScript" title="TypeScript">&nbsp;
+<img src="./icons/nodejs.svg" width="28" height="28" alt="Node.js" title="Node.js">&nbsp;
+<img src="./icons/python.svg" width="28" height="28" alt="Python" title="Python">&nbsp;
+<img src="./icons/hasura.svg" width="28" height="28" alt="Hasura" title="Hasura">&nbsp;
+<img src="./icons/mongodb.svg" width="28" height="28" alt="MongoDB" title="MongoDB">&nbsp;
+<a href="https://www.mysql.com/" title="MySQL">MySQL</a>&nbsp;
+<a href="https://www.postgresql.org/" title="PostgreSQL">PostgreSQL</a>&nbsp;
+</p>
+<sub>HTML5 logo by <a href="https://www.w3.org/">W3C</a>, licensed under CC BY 3.0.</sub>
 
 ### Featured Libraries 🌴
-
-<code><img height="27" src="./icons/react.svg" alt="react" title="React"></code>
-<code><img height="27" src="./icons/react-query.svg" alt="react-query" title="React Query"></code>
-<code><img height="27" src="./icons/socketio.svg" alt="socket.io" title="Socket.io"></code>
-<code><img height="27" src="./icons/zod.svg" alt="zod" title="Zod"></code>
-<code><img height="27" src="./icons/openai.svg" alt="openai" title="OpenAI"></code>
+<p>
+<img src="./icons/react.svg" width="28" height="28" alt="React" title="React">&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./icons/tanstack-query-dark.svg"><img src="./icons/tanstack-query.svg" width="28" height="28" alt="TanStack Query" title="TanStack Query"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./icons/socketio-dark.svg"><img src="./icons/socketio.svg" width="28" height="28" alt="Socket.io" title="Socket.io"></picture>&nbsp;
+<img src="./icons/zod.svg" width="28" height="28" alt="Zod" title="Zod">&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./icons/openai-dark.svg"><img src="./icons/openai.svg" width="28" height="28" alt="OpenAI" title="OpenAI"></picture>&nbsp;
+</p>
 
 ### Frameworks ⚡️
-
-<code><img height="27" src="./icons/nextjs.svg" alt="next.js" title="Next.js"></code>
-<code><img height="27" src="./icons/django.svg" alt="django" title="Django"></code>
-<code><img height="27" src="./icons/express.svg" alt="express" title="Express.js"></code>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./icons/nextjs-dark.svg"><img src="./icons/nextjs.svg" width="28" height="28" alt="Next.js" title="Next.js"></picture>&nbsp;
+<a href="https://www.djangoproject.com/" title="Django"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/django-dark.svg"><img src="./icons/django.svg" height="28" alt="Django" title="Django"></picture></a>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./icons/express-dark.svg"><img src="./icons/express.svg" width="28" height="28" alt="Express.js" title="Express.js"></picture>&nbsp;
+</p>
 
 ### Tools ⚙️
-
-<code><img height="27" src="./icons/github.svg" alt="github" title="GitHub"></code>
-<code><img height="27" src="./icons/slack.svg" alt="slack" title="Slack"></code>
-<code><img height="27" src="./icons/amazonwebservices.svg" alt="aws" title="Amazon Web Services"></code>
-<code><img height="27" src="./icons/circleci.svg" alt="circleci" title="CircleCI"></code>
-<code><img height="27" src="./icons/jira.svg" alt="jira" title="Jira"></code>
-<code><img height="27" src="./icons/trello.svg" alt="trello" title="Trello"></code>
-<code><img height="27" src="./icons/miro.svg" alt="miro" title="Miro"></code>
-<code><img height="27" src="./icons/sentry.svg" alt="sentry" title="Sentry"></code>
-<code><img height="27" src="./icons/postman.svg" alt="postman" title="Postman"></code>
-<code><img height="27" src="./icons/figma.svg" alt="figma" title="Figma"></code>
-<code><img height="27" src="./icons/1password.svg" alt="1password" title="1Password"></code>
-<code><img height="27" src="./icons/vercel.svg" alt="vercel" title="Vercel"></code>
+<p>
+<a href="https://github.com/agustints" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="./icons/github-dark.svg"><img src="./icons/github.svg" width="28" height="28" alt="GitHub" title="GitHub"></picture></a>&nbsp;
+<img src="./icons/slack.svg" width="28" height="28" alt="Slack" title="Slack">&nbsp;
+<img src="./icons/amazonwebservices.svg" width="28" height="28" alt="Amazon Web Services" title="Amazon Web Services">&nbsp;
+<a href="https://circleci.com/" title="CircleCI">CircleCI</a>&nbsp;
+<img src="./icons/jira.svg" width="28" height="28" alt="Jira" title="Jira">&nbsp;
+<img src="./icons/trello.svg" width="28" height="28" alt="Trello" title="Trello">&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./icons/miro-dark.svg"><img src="./icons/miro.svg" width="28" height="28" alt="Miro" title="Miro"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./icons/sentry-dark.svg"><img src="./icons/sentry.svg" width="28" height="28" alt="Sentry" title="Sentry"></picture>&nbsp;
+<img src="./icons/postman.svg" width="28" height="28" alt="Postman" title="Postman">&nbsp;
+<img src="./icons/figma.svg" width="28" height="28" alt="Figma" title="Figma">&nbsp;
+<img src="./icons/1password.svg" width="28" height="28" alt="1Password" title="1Password">&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./icons/vercel-dark.svg"><img src="./icons/vercel.svg" width="28" height="28" alt="Vercel" title="Vercel"></picture>&nbsp;
+</p>
 
 ### CMS ✍️
-
-<code><img height="27" src="./icons/strapi.svg" alt="strapi" title="Strapi"></code>
-<code><img height="27" src="./icons/netlify.svg" alt="netlify cms" title="Netlify CMS"></code>
+<p>
+<img src="./icons/strapi.svg" width="28" height="28" alt="Strapi" title="Strapi">&nbsp;
+<img src="./icons/decapcms.svg" width="28" height="28" alt="Decap CMS" title="Decap CMS">&nbsp;
+</p>
 
 ### Cloud & AWS Services 🌐
-
-<code><img height="27" src="./icons/amazon-ec2.svg" alt="amazon ec2" title="Amazon EC2"></code>
-<code><img height="27" src="./icons/amazon-ecs.svg" alt="amazon ecs" title="Amazon ECS"></code>
-<code><img height="27" src="./icons/amazon-rds.svg" alt="amazon rds" title="Amazon RDS"></code>
-<code><img height="27" src="./icons/amazon-fargate.svg" alt="amazon fargate" title="Amazon Fargate"></code>
-<code><img height="27" src="./icons/amazon-cloudwatch.svg" alt="amazon cloudwatch" title="Amazon CloudWatch"></code>
-<code><img height="27" src="./icons/cloudflare.svg" alt="cloudflare" title="Cloudflare"></code>
+<p>
+<img src="./icons/amazon-ec2.svg" width="28" height="28" alt="Amazon EC2" title="Amazon EC2">&nbsp;
+<img src="./icons/amazon-ecs.svg" width="28" height="28" alt="Amazon ECS" title="Amazon ECS">&nbsp;
+<img src="./icons/amazon-rds.svg" width="28" height="28" alt="Amazon RDS" title="Amazon RDS">&nbsp;
+<img src="./icons/amazon-fargate.svg" width="28" height="28" alt="AWS Fargate" title="AWS Fargate">&nbsp;
+<img src="./icons/amazon-cloudwatch.svg" width="28" height="28" alt="Amazon CloudWatch" title="Amazon CloudWatch">&nbsp;
+<img src="./icons/cloudflare.svg" width="28" height="28" alt="Cloudflare" title="Cloudflare">&nbsp;
+</p>
 
 ### Working Methodologies 🦺
 
