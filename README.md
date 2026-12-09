@@ -22,59 +22,59 @@ I'm excited to see where my journey as a developer takes me. 🚀
 
 ### Technologies 📦
 
-<code><img height="27" src="https://api.iconify.design/simple-icons:html5.svg?color=%2399aab5" alt="html5" title="HTML5"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:css3.svg?color=%2399aab5" alt="css3" title="CSS3"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:javascript.svg?color=%2399aab5" alt="javascript" title="JavaScript"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:typescript.svg?color=%2399aab5" alt="typescript" title="TypeScript"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:nodedotjs.svg?color=%2399aab5" alt="node.js" title="Node.js"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:python.svg?color=%2399aab5" alt="python" title="Python"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:hasura.svg?color=%2399aab5" alt="hasura" title="Hasura"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:mongodb.svg?color=%2399aab5" alt="mongodb" title="MongoDB"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:mysql.svg?color=%2399aab5" alt="mysql" title="MySQL"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:postgresql.svg?color=%2399aab5" alt="postgresql" title="PostgreSQL"></code>
+<code><img height="27" src="./icons/html5.svg" alt="html5" title="HTML5"></code>
+<code><img height="27" src="./icons/css3.svg" alt="css3" title="CSS3"></code>
+<code><img height="27" src="./icons/javascript.svg" alt="javascript" title="JavaScript"></code>
+<code><img height="27" src="./icons/typescript.svg" alt="typescript" title="TypeScript"></code>
+<code><img height="27" src="./icons/nodejs.svg" alt="node.js" title="Node.js"></code>
+<code><img height="27" src="./icons/python.svg" alt="python" title="Python"></code>
+<code><img height="27" src="./icons/hasura.svg" alt="hasura" title="Hasura"></code>
+<code><img height="27" src="./icons/mongodb.svg" alt="mongodb" title="MongoDB"></code>
+<code><img height="27" src="./icons/mysql.svg" alt="mysql" title="MySQL"></code>
+<code><img height="27" src="./icons/postgresql.svg" alt="postgresql" title="PostgreSQL"></code>
 
 ### Featured Libraries 🌴
 
-<code><img height="27" src="https://api.iconify.design/simple-icons:react.svg?color=%2399aab5" alt="react" title="React"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:reactquery.svg?color=%2399aab5" alt="react-query" title="React Query"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:socketdotio.svg?color=%2399aab5" alt="socket.io" title="Socket.io"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:zod.svg?color=%2399aab5" alt="zod" title="Zod"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:openai.svg?color=%2399aab5" alt="openai" title="OpenAI"></code>
+<code><img height="27" src="./icons/react.svg" alt="react" title="React"></code>
+<code><img height="27" src="./icons/react-query.svg" alt="react-query" title="React Query"></code>
+<code><img height="27" src="./icons/socketio.svg" alt="socket.io" title="Socket.io"></code>
+<code><img height="27" src="./icons/zod.svg" alt="zod" title="Zod"></code>
+<code><img height="27" src="./icons/openai.svg" alt="openai" title="OpenAI"></code>
 
 ### Frameworks ⚡️
 
-<code><img height="27" src="https://api.iconify.design/simple-icons:nextdotjs.svg?color=%2399aab5" alt="next.js" title="Next.js"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:django.svg?color=%2399aab5" alt="django" title="Django"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:express.svg?color=%2399aab5" alt="express" title="Express.js"></code>
+<code><img height="27" src="./icons/nextjs.svg" alt="next.js" title="Next.js"></code>
+<code><img height="27" src="./icons/django.svg" alt="django" title="Django"></code>
+<code><img height="27" src="./icons/express.svg" alt="express" title="Express.js"></code>
 
 ### Tools ⚙️
 
-<code><img height="27" src="https://api.iconify.design/simple-icons:github.svg?color=%2399aab5" alt="github" title="GitHub"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:slack.svg?color=%2399aab5" alt="slack" title="Slack"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:amazonwebservices.svg?color=%2399aab5" alt="aws" title="Amazon Web Services"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:circleci.svg?color=%2399aab5" alt="circleci" title="CircleCI"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:jira.svg?color=%2399aab5" alt="jira" title="Jira"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:trello.svg?color=%2399aab5" alt="trello" title="Trello"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:miro.svg?color=%2399aab5" alt="miro" title="Miro"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:sentry.svg?color=%2399aab5" alt="sentry" title="Sentry"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:postman.svg?color=%2399aab5" alt="postman" title="Postman"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:figma.svg?color=%2399aab5" alt="figma" title="Figma"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:1password.svg?color=%2399aab5" alt="1password" title="1Password"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:vercel.svg?color=%2399aab5" alt="vercel" title="Vercel"></code>
+<code><img height="27" src="./icons/github.svg" alt="github" title="GitHub"></code>
+<code><img height="27" src="./icons/slack.svg" alt="slack" title="Slack"></code>
+<code><img height="27" src="./icons/amazonwebservices.svg" alt="aws" title="Amazon Web Services"></code>
+<code><img height="27" src="./icons/circleci.svg" alt="circleci" title="CircleCI"></code>
+<code><img height="27" src="./icons/jira.svg" alt="jira" title="Jira"></code>
+<code><img height="27" src="./icons/trello.svg" alt="trello" title="Trello"></code>
+<code><img height="27" src="./icons/miro.svg" alt="miro" title="Miro"></code>
+<code><img height="27" src="./icons/sentry.svg" alt="sentry" title="Sentry"></code>
+<code><img height="27" src="./icons/postman.svg" alt="postman" title="Postman"></code>
+<code><img height="27" src="./icons/figma.svg" alt="figma" title="Figma"></code>
+<code><img height="27" src="./icons/1password.svg" alt="1password" title="1Password"></code>
+<code><img height="27" src="./icons/vercel.svg" alt="vercel" title="Vercel"></code>
 
 ### CMS ✍️
 
-<code><img height="27" src="https://api.iconify.design/simple-icons:strapi.svg?color=%2399aab5" alt="strapi" title="Strapi"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:netlify.svg?color=%2399aab5" alt="netlify cms" title="Netlify CMS"></code>
+<code><img height="27" src="./icons/strapi.svg" alt="strapi" title="Strapi"></code>
+<code><img height="27" src="./icons/netlify.svg" alt="netlify cms" title="Netlify CMS"></code>
 
 ### Cloud & AWS Services 🌐
 
-<code><img height="27" src="https://api.iconify.design/simple-icons:amazonec2.svg?color=%2399aab5" alt="amazon ec2" title="Amazon EC2"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:amazonecs.svg?color=%2399aab5" alt="amazon ecs" title="Amazon ECS"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:amazonrds.svg?color=%2399aab5" alt="amazon rds" title="Amazon RDS"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:awsfargate.svg?color=%2399aab5" alt="amazon fargate" title="Amazon Fargate"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:amazoncloudwatch.svg?color=%2399aab5" alt="amazon cloudwatch" title="Amazon CloudWatch"></code>
-<code><img height="27" src="https://api.iconify.design/simple-icons:cloudflare.svg?color=%2399aab5" alt="cloudflare" title="Cloudflare"></code>
+<code><img height="27" src="./icons/amazon-ec2.svg" alt="amazon ec2" title="Amazon EC2"></code>
+<code><img height="27" src="./icons/amazon-ecs.svg" alt="amazon ecs" title="Amazon ECS"></code>
+<code><img height="27" src="./icons/amazon-rds.svg" alt="amazon rds" title="Amazon RDS"></code>
+<code><img height="27" src="./icons/amazon-fargate.svg" alt="amazon fargate" title="Amazon Fargate"></code>
+<code><img height="27" src="./icons/amazon-cloudwatch.svg" alt="amazon cloudwatch" title="Amazon CloudWatch"></code>
+<code><img height="27" src="./icons/cloudflare.svg" alt="cloudflare" title="Cloudflare"></code>
 
 ### Working Methodologies 🦺
 
